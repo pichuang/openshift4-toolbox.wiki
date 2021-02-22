@@ -1,1 +1,1 @@
-- OpenShift 4 Size Flavors
+- [OpenShift 4 Size Flavors](./flavors)
